@@ -1,6 +1,6 @@
 ## Image Posts
 
-Image posts enable users to share funny memes or useful graphics along with a caption on the main feed. To submit an image post, you go to the submit page by clicking the plus navigation icon on mobile and select “image” in the top right. Here, you can upload a photo and caption, and once approved it’ll show up on the main feed alongside normal text posts. 
+Image posts enable users to share funny memes or useful graphics along with a caption on the main feed. To submit an image post, you can go to the submit page by clicking the plus navigation icon on mobile and select “image” in the top right. Here, you can upload a photo and caption, and once approved it’ll show up on the main feed alongside normal text posts. 
 
 ## Events
 
