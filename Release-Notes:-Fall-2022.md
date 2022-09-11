@@ -38,6 +38,6 @@ Top Fan Badges are awarded to the most active members of the community, judged i
 
 Pronouns can now be added under the Personal Information section of a user's profile page. These pronouns are then displayed on the profile page itself, along with the user's hover card.
 
-## Display Name
+## Preferred Name
 
-The name of yours that is displayed on Dear Blueno is now changeable via the Personal Information section of a user's profile page. While it is important that your Display Name remains the actual name you go by, the ability to change Display Name is intended for those who's email name is too formal or no longer accurate. 
+The name of yours that is displayed on Dear Blueno is now changeable via the Personal Information section of a user's profile page. While it is important that your Preferred Name remains the actual name you go by, the ability to change Preferred Name is intended for those who's email name is too formal or no longer accurate. 
